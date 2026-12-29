@@ -95,8 +95,8 @@ these Terms.
   applicable taxes. Payments are processed by Stripe; we do not store your
   card details.
 - **Token packs.** Token packs are sold separately from the basic plan.
-  The pack size and price are those stated when you buy. Contact
-  info@agntsparkllc.com for the packs currently on sale.
+  Buy them at https://api.agntspark.com. The pack size and price are those
+  stated when you buy.
 - **Renewal and cancellation.** Subscriptions renew automatically each month
   until cancelled. You can cancel at any time; cancellation takes effect at
   the end of the current billing period, and the account then returns to the
