@@ -26,7 +26,7 @@ TEMPLATE = """<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{title} — AgntSpark</title>
-<meta name="description" content="{title} for AgntSpark, operated by AgntSpark LLC.">
+<meta name="description" content="{title} for AgntSpark, operated by AgntSpark LLC. AgntSpark LLC sells a basic plan and token packs.">
 <link rel="canonical" href="https://agntsparkllc.com/{slug}/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">

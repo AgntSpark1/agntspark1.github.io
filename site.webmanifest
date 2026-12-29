@@ -1,7 +1,7 @@
 {
   "name": "AgntSpark",
   "short_name": "AgntSpark",
-  "description": "Hosting for AI agents — each with its own HTTPS endpoint, private by default.",
+  "description": "Basic plan for hosting AI agents, and token packs sold separately. Each agent has its own HTTPS endpoint, private by default.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#FAF9F6",
