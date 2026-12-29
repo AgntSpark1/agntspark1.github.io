@@ -41,8 +41,8 @@ unsure whether something is allowed, ask us at info@agntsparkllc.com first.
 - Mine cryptocurrency or run proof-of-work computation.
 - Run open proxies, VPN endpoints or anonymization services.
 - Host file sharing or content delivery unrelated to your Agents' function.
-- Resell or sublicense the Service as a hosting product without our written
-  agreement.
+- Resell or sublicense the Service, including the basic plan or token packs,
+  as a hosting product without our written agreement.
 
 **Misuse AI**
 

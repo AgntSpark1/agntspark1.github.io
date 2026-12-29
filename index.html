@@ -3,25 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AgntSpark — Put an AI agent on the internet. Keep it private.</title>
-<meta name="description" content="AgntSpark hosts AI agents. Deploy a template or your own container image and each agent gets its own HTTPS endpoint, private by default with per-agent access keys, rate limits, replicas and metered usage. Built by AgntSpark LLC, Sheridan, Wyoming.">
+<title>AgntSpark — Basic plan and token packs for AI agents</title>
+<meta name="description" content="AgntSpark LLC sells a basic plan and token packs to users. The basic plan hosts AI agents with their own HTTPS endpoints, private by default. Token packs are sold separately. Built by AgntSpark LLC, Sheridan, Wyoming.">
 <link rel="canonical" href="https://agntsparkllc.com/">
 <meta name="theme-color" content="#FAF9F6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E0E0C" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AgntSpark">
-<meta property="og:title" content="AgntSpark — Put an AI agent on the internet. Keep it private.">
-<meta property="og:description" content="Deploy a template or your own container image. Every agent gets its own HTTPS endpoint, private by default, and you bring your own model provider key.">
+<meta property="og:title" content="AgntSpark — Basic plan and token packs for AI agents">
+<meta property="og:description" content="AgntSpark LLC sells a basic plan and token packs. Deploy a template or your own container image. Every agent gets its own HTTPS endpoint, private by default.">
 <meta property="og:url" content="https://agntsparkllc.com/">
 <meta property="og:image" content="https://agntsparkllc.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="AgntSpark — Put an AI agent on the internet. Keep it private.">
+<meta property="og:image:alt" content="AgntSpark — Basic plan and token packs for AI agents">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@agntsparkllc">
 <meta name="twitter:image" content="https://agntsparkllc.com/og-image.png">
-<meta name="twitter:title" content="AgntSpark — Put an AI agent on the internet. Keep it private.">
-<meta name="twitter:description" content="Deploy a template or your own container image. Every agent gets its own HTTPS endpoint, private by default, and you bring your own model provider key.">
+<meta name="twitter:title" content="AgntSpark — Basic plan and token packs for AI agents">
+<meta name="twitter:description" content="AgntSpark LLC sells a basic plan and token packs. Deploy a template or your own container image. Every agent gets its own HTTPS endpoint, private by default.">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -41,7 +41,7 @@
       "url": "https://agntsparkllc.com/",
       "email": "info@agntsparkllc.com",
       "foundingDate": "2026",
-      "description": "AgntSpark LLC builds and operates AgntSpark, a hosting platform for AI agents. Each agent runs in its own containers and answers at its own HTTPS endpoint.",
+      "description": "AgntSpark LLC sells a basic plan and token packs to users and operates AgntSpark, a hosting platform for AI agents. Each agent runs in its own containers and answers at its own HTTPS endpoint.",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "30 N Gould St Ste N",
@@ -79,7 +79,7 @@
       "publisher": {
         "@id": "https://agntsparkllc.com/#organization"
       },
-      "description": "Hosting for AI agents: deploy a template or your own container image and it runs in managed containers with its own HTTPS endpoint, private by default, with per-agent access keys, rate limits, replicas and metered usage. REST API, Python SDK and CLI.",
+      "description": "Basic plan and token packs for AI agents: deploy a template or your own container image and it runs in managed containers with its own HTTPS endpoint, private by default, with per-agent access keys, rate limits, replicas and metered usage. REST API, Python SDK and CLI.",
       "offers": [
         {
           "@type": "Offer",
@@ -300,6 +300,10 @@ h2 { font-size: clamp(30px, 3.6vw, 44px); line-height: 1.08; letter-spacing: -0.
 .plan li b { font-weight: 500; font-family: var(--mono); font-size: 13.5px; text-align: right; }
 .plan .btn { width: 100%; }
 .fine { margin-top: 20px; font-size: 13.5px; color: var(--muted); }
+.token-pack { margin-top: 20px; background: var(--card); border: 1px solid var(--rule); border-radius: 14px; padding: 28px; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 24px; align-items: center; }
+.token-pack h3 { font-size: 15px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; font-family: var(--mono); }
+.token-pack p { margin-top: 10px; color: var(--ink-2); font-size: 15px; }
+.token-pack .btn { justify-self: end; }
 
 /* open source */
 .repos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 40px; }
@@ -353,6 +357,8 @@ footer a:hover { color: var(--ink); }
   .arrow { min-width: 0; padding: 8px 0; }
   .arrow svg { width: 14px; height: 28px; transform: rotate(90deg); }
   .grid, .tpls, .plans, .repos { grid-template-columns: 1fr 1fr; }
+  .token-pack { grid-template-columns: 1fr; }
+  .token-pack .btn { justify-self: start; }
   footer .wrap { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 720px) {
@@ -408,12 +414,12 @@ footer a:hover { color: var(--ink); }
     <div>
       <span class="eyebrow"><span class="pulse" aria-hidden="true"></span>Invite-only alpha · live</span>
       <h1>Put an AI agent on the internet. <span class="hl">Keep it private.</span></h1>
-      <p class="lede">AgntSpark runs your agent in managed containers and gives it its own HTTPS endpoint. Callers need one of the agent's access keys, rate limits are on from the start, and your model provider key stays encrypted.</p>
+      <p class="lede">AgntSpark LLC sells a basic plan and, separately, token packs. The basic plan runs your agent in managed containers and gives it its own HTTPS endpoint. Callers need one of the agent's access keys, rate limits are on from the start, and your model provider key stays encrypted. Token packs are a separate purchase from the basic plan.</p>
       <div class="hero-cta">
         <a class="btn btn-primary btn-lg" href="mailto:info@agntsparkllc.com?subject=Invite%20request&amp;body=Name%3A%0D%0ACompany%3A%0D%0AWhat%20you%20want%20to%20build%3A%0D%0A">Request an invite →</a>
         <a class="btn btn-ghost btn-lg" href="https://docs.agntspark.com/getting-started/quick-start/">Read the quick start</a>
       </div>
-      <p class="hero-note">Free plan available · Pro $29/month · Bring your own OpenAI, Anthropic or Google key</p>
+      <p class="hero-note">Basic plan: Free or Pro $29/month · Token packs sold separately · Bring your own OpenAI, Anthropic or Google key</p>
     </div>
 
     <div class="code" aria-label="Example: deploy and call an agent">
@@ -643,8 +649,8 @@ footer a:hover { color: var(--ink); }
 <section class="band" id="pricing">
   <div class="wrap">
     <span class="kicker">Pricing</span>
-    <h2>Pay for hosting. Your model bill stays yours.</h2>
-    <p class="sub">Limits are checked before anything starts, so you're never billed for going over — a request past a limit is simply refused.</p>
+    <h2>Basic plan for hosting. Token packs sold separately.</h2>
+    <p class="sub">AgntSpark LLC sells two things to users: a basic plan, and token packs. The Free and Pro plans below are the basic plan. They cover hosting, with the limits listed. Token packs are a separate purchase. Limits are checked before anything starts, so you're never billed for going over — a request past a limit is simply refused.</p>
 
     <div class="plans">
       <div class="plan">
@@ -686,7 +692,14 @@ footer a:hover { color: var(--ink); }
         <a class="btn btn-ghost" href="mailto:info@agntsparkllc.com?subject=Custom%20plan">Contact us</a>
       </div>
     </div>
-    <p class="fine">Prices in US dollars, billed monthly through Stripe, plus applicable tax. Get Pro signs you in to the console and takes you to Stripe's secure checkout; your account switches to Pro as soon as the payment goes through. Cancel any time; you keep Pro until the end of the period. Every plan includes the API, SDK, CLI, logs, metrics and usage reports.</p>
+    <div class="token-pack" id="token-packs">
+      <div>
+        <h3>Token packs</h3>
+        <p>Separately from the basic plan, customers can buy token packs. Pack prices and sizes are confirmed when you buy. Email us for the packs currently on sale.</p>
+      </div>
+      <a class="btn btn-ghost" href="mailto:info@agntsparkllc.com?subject=Token%20pack%20purchase">Ask about token packs</a>
+    </div>
+    <p class="fine">Basic-plan prices are in US dollars, billed monthly through Stripe, plus applicable tax. Get Pro signs you in to the console and takes you to Stripe's secure checkout; your account switches to Pro as soon as the payment goes through. Cancel any time; you keep Pro until the end of the period. Every basic plan includes the API, SDK, CLI, logs, metrics and usage reports. Token packs are sold separately from the basic plan. Model provider usage is billed by OpenAI, Anthropic or Google, not by AgntSpark.</p>
   </div>
 </section>
 
@@ -713,7 +726,7 @@ footer a:hover { color: var(--ink); }
     <div>
       <span class="kicker">Company</span>
       <h2>Built and run by AgntSpark LLC.</h2>
-      <p class="sub">AgntSpark was founded in 2026 by Xinning Wu and is registered in Sheridan, Wyoming. We started it because putting an agent in front of users still means running servers, TLS, routing, auth and scaling that have nothing to do with the agent itself. We run that part so developers and small teams can ship the agent.</p>
+      <p class="sub">AgntSpark was founded in 2026 by Xinning Wu and is registered in Sheridan, Wyoming. AgntSpark LLC sells a basic plan for hosting AI agents, and separately sells token packs. We started it because putting an agent in front of users still means running servers, TLS, routing, auth and scaling that have nothing to do with the agent itself. We run that part so developers and small teams can ship the agent.</p>
       <p class="sub" style="margin-top:16px">The platform is live in an invite-only alpha: agents deploy and serve traffic today, and we're onboarding a small number of teams at a time.</p>
     </div>
     <dl class="ledger">
@@ -722,7 +735,7 @@ footer a:hover { color: var(--ink); }
       <div><dt>Entity</dt><dd>Wyoming limited liability company</dd></div>
       <div><dt>Founded</dt><dd>2026</dd></div>
       <div><dt>Address</dt><dd>30 N Gould St Ste N<br>Sheridan, WY 82801, USA</dd></div>
-      <div><dt>Product</dt><dd>AgntSpark — hosting for AI agents</dd></div>
+      <div><dt>Product</dt><dd>AgntSpark — basic plan for hosting AI agents, and token packs sold separately</dd></div>
       <div><dt>Contact</dt><dd><a href="mailto:info@agntsparkllc.com">info@agntsparkllc.com</a></dd></div>
       <div><dt>Code</dt><dd><a href="https://github.com/AgntSpark1">github.com/AgntSpark1</a></dd></div>
       <div><dt>X</dt><dd><a href="https://x.com/agntsparkllc" rel="me">@agntsparkllc</a></dd></div>
@@ -737,6 +750,14 @@ footer a:hover { color: var(--ink); }
     <h2>Questions people ask first.</h2>
     <div class="faq">
       <details>
+        <summary>What do you sell?</summary>
+        <p>AgntSpark LLC sells a basic plan and, separately, token packs. The basic plan is the Free plan or Pro at $29/month, and it covers hosting for your agents. Token packs are a separate purchase. Pack prices and sizes are confirmed when you buy; email <a href="mailto:info@agntsparkllc.com?subject=Token%20pack%20purchase">info@agntsparkllc.com</a> for the packs currently on sale. API keys and access keys still authenticate the API and private agents; they are account credentials, not the token packs.</p>
+      </details>
+      <details>
+        <summary>How do I buy a token pack?</summary>
+        <p>Token packs are sold separately from the basic plan. Email <a href="mailto:info@agntsparkllc.com?subject=Token%20pack%20purchase">info@agntsparkllc.com</a> for the packs currently on sale, including pack size and price.</p>
+      </details>
+      <details>
         <summary>How do I get access?</summary>
         <p>The alpha is invite-only. Email <a href="mailto:info@agntsparkllc.com?subject=Invite%20request">info@agntsparkllc.com</a> with what you want to build, and we'll send an invite code. Sign up at <a href="https://agntapi.agntspark.com">agntapi.agntspark.com</a> with that code.</p>
       </details>
@@ -746,7 +767,7 @@ footer a:hover { color: var(--ink); }
       </details>
       <details>
         <summary>Do you charge for model usage?</summary>
-        <p>No. You bring your own OpenAI, Anthropic or Google key, and your provider bills you directly. AgntSpark charges only for hosting, per the plans above.</p>
+        <p>No. You bring your own OpenAI, Anthropic or Google key, and your provider bills you directly. AgntSpark charges for the basic plan, per the plans above, and sells token packs separately.</p>
       </details>
       <details>
         <summary>What can I deploy?</summary>
@@ -790,7 +811,7 @@ footer a:hover { color: var(--ink); }
         <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M5.5 27.5 L16 5 L26.5 27.5" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 13.8 Q16.7 19.3 22.2 20 Q16.7 20.7 16 26.2 Q15.3 20.7 9.8 20 Q15.3 19.3 16 13.8Z" fill="#FF5A1F"/></svg>
         AgntSpark
       </a>
-      <p style="margin-top:12px;max-width:26em">Hosting for AI agents — each with its own HTTPS endpoint, private by default.</p>
+      <p style="margin-top:12px;max-width:26em">Basic plan for hosting AI agents, and token packs sold separately. Each agent has its own HTTPS endpoint, private by default.</p>
     </div>
     <div>
       <h5>Product</h5>
@@ -799,6 +820,7 @@ footer a:hover { color: var(--ink); }
         <li><a href="#features">Features</a></li>
         <li><a href="#templates">Templates</a></li>
         <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#token-packs">Token packs</a></li>
       </ul>
     </div>
     <div>

@@ -1,10 +1,11 @@
 # Privacy Policy
 
-**Effective date:** September 17, 2026
+**Effective date:** December 29, 2026
 
 This policy explains how AgntSpark LLC ("AgntSpark", "we") handles personal
-data when you use the AgntSpark website, console, API, SDK, command-line tool
-and hosted agents (the "Service").
+data when you use the AgntSpark website, console, API, SDK, command-line tool,
+the basic plan, token packs, and hosted agents (the "Service").
+AgntSpark LLC sells a basic plan and, separately, token packs.
 
 It covers two roles:
 
@@ -23,9 +24,11 @@ It covers two roles:
 
 **Billing data**
 
-- If you subscribe to a paid plan, Stripe collects your payment details. We
-  receive and store only your Stripe customer ID, subscription ID and
-  subscription status. We never see or store full card numbers.
+- If you subscribe to a paid basic plan, Stripe collects your payment
+  details. We receive and store only your Stripe customer ID, subscription
+  ID and subscription status. We never see or store full card numbers.
+- If you buy a token pack, we keep the purchase record needed to fulfill
+  that pack, such as the account, pack purchased, and payment status.
 
 **Keys and configuration**
 
@@ -70,7 +73,7 @@ It covers two roles:
 
 - To provide the Service: authenticate you, run and route your Agents, and
   enforce plan limits and rate limits.
-- To bill paid plans.
+- To bill the basic plan and to fulfill token-pack purchases.
 - To secure the Service, prevent abuse and investigate misuse.
 - To contact you about your account, security, and changes to the Service or
   our policies.

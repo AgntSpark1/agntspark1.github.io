@@ -1,10 +1,11 @@
 # Terms of Service
 
-**Effective date:** September 17, 2026
+**Effective date:** December 29, 2026
 
 These Terms of Service ("Terms") govern your use of the AgntSpark platform,
 including the website at agntsparkllc.com, the console and API at
-agntapi.agntspark.com, the SDK and command-line tool, and agents hosted at
+agntapi.agntspark.com, the SDK and command-line tool, the basic plan,
+token packs, and agents hosted at
 \*.run.agntspark.com (together, the "Service"). The Service is provided by
 AgntSpark LLC, a Wyoming limited liability company ("AgntSpark", "we", "us").
 
@@ -14,8 +15,20 @@ have authority to do so. If you don't agree, don't use the Service.
 
 ## 1. The Service
 
-AgntSpark hosts software agents ("Agents") that you configure or supply,
-runs them in containers, and makes each one reachable at its own URL.
+AgntSpark LLC sells a basic plan and, separately, token packs.
+
+The basic plan is the free plan or a paid plan such as Pro. It covers
+hosting for software agents ("Agents") that you configure or supply.
+AgntSpark runs those Agents in containers and makes each one reachable at
+its own URL.
+
+Token packs are a separate purchase from the basic plan. Pack size and
+price are those stated when you buy. Buying a token pack is not the same
+as upgrading the basic plan.
+
+API keys authenticate your account to the AgntSpark API. Access keys
+authenticate callers of a private Agent. Those keys are account
+credentials; they are not the token packs sold separately.
 
 **Alpha.** The Service is in an invite-only alpha. Features, limits and
 prices may change, and the Service may be interrupted or discontinued. There
@@ -69,6 +82,11 @@ these Terms.
 
 ## 5. Plans, fees and payment
 
+- **What you buy.** AgntSpark LLC sells a basic plan and, separately, token
+  packs. The basic plan is the free plan or a paid plan. Token packs are
+  not part of the monthly basic-plan subscription. We do not sell
+  model-provider tokens; when you supply a key for OpenAI, Anthropic or
+  Google, that provider bills you directly.
 - **Plans.** The free plan and paid plans have the limits described in our
   [plans documentation](https://docs.agntspark.com/reference/plans-and-usage/).
   We may change the free plan's limits at any time.
@@ -76,13 +94,17 @@ these Terms.
   price shown when you subscribe (Pro is currently $29 per month), plus
   applicable taxes. Payments are processed by Stripe; we do not store your
   card details.
+- **Token packs.** Token packs are sold separately from the basic plan.
+  The pack size and price are those stated when you buy. Contact
+  info@agntsparkllc.com for the packs currently on sale.
 - **Renewal and cancellation.** Subscriptions renew automatically each month
   until cancelled. You can cancel at any time; cancellation takes effect at
   the end of the current billing period, and the account then returns to the
   free plan's limits. Running Agents that exceed those limits may keep
   running, but you cannot add resources until the account is back under
   them.
-- **Refunds.** Fees are non-refundable except where required by law.
+- **Refunds.** Basic-plan fees are non-refundable except where required by
+  law. Token-pack refund terms are those stated when you buy the pack.
 - **Failed payments.** If a payment fails, we may move the account to the
   free plan.
 - **Price changes.** We will give at least 30 days' notice of a price
